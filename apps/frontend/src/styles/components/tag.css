@@ -1,0 +1,107 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  transition: background-color 0.2s;
+}
+
+.tag--primary {
+  background: #007bff;
+  color: white;
+}
+
+.tag--removable {
+  background: #dc3545;
+  color: white;
+  cursor: pointer;
+}
+
+.tag--removable:hover {
+  background: #c82333;
+}
+
+.tag--add {
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+}
+
+.tag--add:hover {
+  background: #218838;
+}
+
+.tag--cancel {
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.tag__remove-button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.75rem;
+}
+
+.tag__text {
+  font-size: 0.75rem;
+}
+
+.tag-input {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.tag-input__field {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  width: 80px;
+}
+
+.tag-input__field:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.tag-input__button {
+  padding: 0.25rem 0.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tag-input__button--add {
+  background: #28a745;
+  color: white;
+}
+
+.tag-input__button--add:hover {
+  background: #218838;
+}
+
+.tag-input__button--cancel {
+  background: #6c757d;
+  color: white;
+}
+
+.tag-input__button--cancel:hover {
+  background: #5a6268;
+}

@@ -1,0 +1,129 @@
+.posts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.posts-table__header {
+  background: #f8f9fa;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.posts-table__header-cell {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-right: 1px solid #e0e0e0;
+}
+
+.posts-table__header-cell--sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.posts-table__header-cell--sortable:hover {
+  background-color: #f0f0f0;
+}
+
+.posts-table__header-cell:last-child {
+  border-right: none;
+}
+
+.posts-table__row {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.posts-table__row:hover {
+  background: #f8f9fa;
+}
+
+.posts-table__cell {
+  padding: 1rem;
+  border-right: 1px solid #e0e0e0;
+  vertical-align: top;
+}
+
+.posts-table__cell:last-child {
+  border-right: none;
+}
+
+.posts-table__text {
+  max-width: 300px;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+.posts-table__status {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.posts-table__status--flagged {
+  background: #fee;
+  color: #c53030;
+}
+
+.posts-table__status--under-review {
+  background: #fef3cd;
+  color: #856404;
+}
+
+.posts-table__status--dismissed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.posts-table__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.posts-table__tag {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background: #e9ecef;
+  color: #495057;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  margin-right: 0.25rem;
+}
+
+.posts-table__tag--removable {
+  background: #dc3545;
+  color: white;
+  cursor: pointer;
+  position: relative;
+}
+
+.posts-table__tag--removable:hover {
+  background: #c82333;
+}
+
+.posts-table__tag--add {
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+}
+
+.posts-table__tag--add:hover {
+  background: #218838;
+}
+
+.posts-table__date {
+  font-size: 0.875rem;
+  color: #666;
+}
